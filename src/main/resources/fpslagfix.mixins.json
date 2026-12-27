@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "package": "com.fpslagfix.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "EntityTickMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
+
